@@ -1,0 +1,28 @@
+{
+  "spenders": {
+    "123456789": {
+      "alias": "ivan"
+    },
+    "987654321": {
+      "alias": "masha"
+    }
+  },
+  "categories": {
+    "#еда": {
+      "fireflyCategoryId": "12",
+      "displayName": "Еда"
+    },
+    "#транспорт": {
+      "fireflyCategoryId": "15",
+      "displayName": "Транспорт"
+    },
+    "#дом": {
+      "fireflyCategoryId": "18",
+      "displayName": "Дом"
+    },
+    "#кофе": {
+      "fireflyCategoryId": "21",
+      "displayName": "Кофе"
+    }
+  }
+}
